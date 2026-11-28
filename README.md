@@ -154,7 +154,7 @@ The subharmonic synth, psychoacoustic bass, tube preamp, loudness, and crossfeed
 3.  A drive named `RPI-RP2` (or `RP2350`) will appear.
 4.  Drag and drop the `.uf2` file onto this drive.
 5.  The Pico will reboot and appear as a "Weeb Labs DSPi" audio device.
-6.  Download and launch the DSPi Console application to control the DSPi.
+6.  Launch the DSPi Console application to control the DSPi. DSPi Console can be installed on [MacOS](https://github.com/WeebLabs/DSPi-Console), [Windows](https://github.com/WeebLabs/DSPi-Console-Windows) and [Linux](https://github.com/WeebLabs/DSPi-Console-Linux).
 
 ### Wiring Guide
 
